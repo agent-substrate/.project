@@ -22,6 +22,6 @@ This repository holds the canonical metadata for [Agent Substrate](https://githu
 
 ## Community
 
-For community information, see the [Agent Substrate community page](https://github.com/agent-substrate/substrate#community).
+Meetings, mailing list and chat are in the [community section of the main repository](https://github.com/agent-substrate/substrate#community).
 
-Participation in the Agent Substrate project is governed by the [CNCF Code of Conduct](https://github.com/cncf/foundation/blob/main/code-of-conduct.md)
+Participation in the Agent Substrate project is governed by the [CNCF Code of Conduct](https://github.com/cncf/foundation/blob/main/code-of-conduct.md).
